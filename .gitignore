@@ -36,3 +36,15 @@ yarn-error.log*
 # Misc
 .DS_Store
 *.pem
+
+*.venv
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints
+.idea/
+.vscode/
+*.swp
+*.swo
+*.bak
+*.orig
